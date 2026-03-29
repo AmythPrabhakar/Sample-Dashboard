@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+graphviz
+plotly
+langchain
+langchain-google-genai
+langchain-experimental
+google-generativeai
+python-dotenv
